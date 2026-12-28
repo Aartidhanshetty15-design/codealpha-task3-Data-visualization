@@ -1,0 +1,21 @@
+Student_ID,Study_Hours,Attendance_Percent,Previous_Score,Final_Score,Result
+1,2,65,55,58,Needs Improvement
+2,3,70,60,64,Pass
+3,1,55,48,50,Needs Improvement
+4,4,80,68,72,Pass
+5,5,88,72,78,Pass
+6,2,68,58,60,Pass
+7,6,92,80,86,Pass
+8,3,75,63,67,Pass
+9,4,82,70,75,Pass
+10,1,60,45,49,Needs Improvement
+11,5,85,75,81,Pass
+12,6,95,82,90,Pass
+13,2,66,57,59,Needs Improvement
+14,3,72,61,65,Pass
+15,7,98,88,94,Pass
+16,4,78,69,73,Pass
+17,5,90,77,84,Pass
+18,1,58,50,52,Needs Improvement
+19,6,93,84,89,Pass
+20,3,74,64,68,Pass
